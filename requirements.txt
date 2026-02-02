@@ -1,0 +1,31 @@
+# PDF Data Extractor Requirements
+
+# PDF Processing
+pypdf
+PyPDF2
+pdfplumber
+reportlab
+python-multipart
+
+# Data Processing
+pandas
+openpyxl
+
+# Web Framework
+fastapi
+pydantic
+uvicorn[standard]
+
+# HTTP Requests
+requests
+httpx
+
+# LangChain & Groq
+langchain
+langchain-groq
+langchain-core
+
+python-dotenv
+
+ocrmypdf
+Pillow
